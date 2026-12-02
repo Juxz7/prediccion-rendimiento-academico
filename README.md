@@ -3,7 +3,7 @@
 Trabajo Final del curso **Taller de Desarrollo de Aplicaciones con Machine Learning** (SENATI, 2026).
 Autor: **Jesus Carlos Cumpally Alanoca** · Instructor: Yolfer Carrasco Rosales.
 
-- **App publicada:** https://rendimiento-academico-jcumpally.streamlit.app
+- **App publicada:** https://prediccion-rendimiento-jc.streamlit.app
 - **Notebook en Google Colab:** [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Juxz7/prediccion-rendimiento-academico/blob/main/notebook/TrabajoFinal_RendimientoAcademico_JesusCumpally.ipynb)
 
 Aplicación Streamlit que usa un modelo de clasificación supervisada (Árbol de Decisión, scikit-learn) para estimar
