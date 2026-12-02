@@ -1,0 +1,95 @@
+{
+  "modelo": "Árbol de Decisión",
+  "hiperparametros": {
+    "class_weight": "balanced",
+    "criterion": "entropy",
+    "max_depth": 3,
+    "min_samples_leaf": 10
+  },
+  "variables": [
+    "nota_periodo1",
+    "nota_periodo2",
+    "cursos_desaprobados",
+    "inasistencias",
+    "horas_estudio",
+    "edad",
+    "apoyo_escolar",
+    "apoyo_familiar",
+    "clases_particulares",
+    "actividades_extra",
+    "aspira_superior",
+    "tiempo_libre",
+    "salidas_amigos"
+  ],
+  "clases": [
+    "Bajo",
+    "Medio",
+    "Alto"
+  ],
+  "criterio_objetivo": {
+    "Bajo": "G3 de 0 a 9",
+    "Medio": "G3 de 10 a 13",
+    "Alto": "G3 de 14 a 20"
+  },
+  "metricas_prueba": {
+    "F1-macro CV (media)": 0.8772,
+    "F1-macro CV (desv.)": 0.0541,
+    "Accuracy": 0.8861,
+    "Precision (macro)": 0.887,
+    "Recall (macro)": 0.9009,
+    "F1 (macro)": 0.8925,
+    "Recall Bajo": 0.8846,
+    "Precision Bajo": 0.8519
+  },
+  "comparacion": [
+    {
+      "modelo": "Regresión Logística",
+      "F1-macro CV (media)": 0.8463,
+      "F1-macro CV (desv.)": 0.0362,
+      "Accuracy": 0.8608,
+      "Precision (macro)": 0.875,
+      "Recall (macro)": 0.866,
+      "F1 (macro)": 0.869,
+      "Recall Bajo": 0.7692,
+      "Precision Bajo": 0.8696
+    },
+    {
+      "modelo": "Árbol de Decisión",
+      "F1-macro CV (media)": 0.8772,
+      "F1-macro CV (desv.)": 0.0541,
+      "Accuracy": 0.8861,
+      "Precision (macro)": 0.887,
+      "Recall (macro)": 0.9009,
+      "F1 (macro)": 0.8925,
+      "Recall Bajo": 0.8846,
+      "Precision Bajo": 0.8519
+    },
+    {
+      "modelo": "Random Forest",
+      "F1-macro CV (media)": 0.8637,
+      "F1-macro CV (desv.)": 0.0467,
+      "Accuracy": 0.8861,
+      "Precision (macro)": 0.8997,
+      "Recall (macro)": 0.8916,
+      "F1 (macro)": 0.8954,
+      "Recall Bajo": 0.8462,
+      "Precision Bajo": 0.8462
+    },
+    {
+      "modelo": "KNN",
+      "F1-macro CV (media)": 0.7732,
+      "F1-macro CV (desv.)": 0.0628,
+      "Accuracy": 0.7975,
+      "Precision (macro)": 0.8224,
+      "Recall (macro)": 0.7981,
+      "F1 (macro)": 0.8019,
+      "Recall Bajo": 0.6154,
+      "Precision Bajo": 0.8421
+    }
+  ],
+  "n_entrenamiento": 316,
+  "n_prueba": 79,
+  "dataset": "UCI Student Performance - Matemáticas (Cortez y Silva, 2008), licencia CC BY 4.0",
+  "version_sklearn": "1.9.1",
+  "fecha_entrenamiento": "2026-12-02"
+}
